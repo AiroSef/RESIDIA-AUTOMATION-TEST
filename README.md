@@ -92,9 +92,12 @@ This framework utilizes an **Actor-based Page Object Model**. By separating conc
 - **Modular vs. Standard POM**: Modular actors increase initial complexity but offer significant maintenance benefits for complex, multi-user workflows.
 - **Stability Over Speed**: We prioritize test reliability by allowing generous timeouts for status transitions in shared environments.
 
+### Test Reports
+Execution reports (including screenshots and traces on failure) are automatically generated and uploaded as **GitHub Action artifacts** in the CI pipeline. You can download them directly from the completed workflow runs.
+
 ### Future Improvements
 - **Dashboard Deep-Linking**: Directly navigating to requests via URL to bypass table filtering logic.
-- **Reporting & Alerts**: Deploying reports to GitHub Pages and integrating real-time alerts (Slack/WhatsApp) via webhooks.
+- **Alerts Integration**: Integrating real-time alerts (Slack/WhatsApp) via webhooks on critical failures.
 - **CI Sharding**: Splitting tests into parallel shards to optimize feedback loops for long-running workflows.
 
 ---
